@@ -1,0 +1,6 @@
+{
+  "name": "TallerOBD",
+  "description": "Aplicación de diagnóstico automotriz OBD-II ELM327 con datos en vivo, selector de PIDs, códigos de falla DTC y cuadro congelado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
